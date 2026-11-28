@@ -1,0 +1,9 @@
+# nnunetv2 matches training (2.8.1). torch 2.13.0 = newest version supported by HF ZeroGPU (trained with 2.14.1; weights load across versions).
+torch==2.13.0
+nnunetv2==2.8.1
+SimpleITK
+nibabel
+numpy
+matplotlib
+gradio==6.32.0
+spaces

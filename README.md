@@ -43,6 +43,7 @@ Dataset Size: 32.7 GB (TCIA training/validation image download)
 | --- | --- |
 | `scripts/` | Cohort description, split and label-volume scripts (preprocessing and evaluation scripts to be added) |
 | `notebooks/` | Exploration and modelling notebooks (planned) |
+| `interface/` | Gradio interface source, dependencies, and deployment notes (no MRI data or model weights) |
 | `splits/` | Patient-level train/validation/test ID lists (fixed seed) |
 | `results/` | Cohort and label summaries; later metrics and run settings (no images, no model weights) |
 | `figures/` | Figures used in the reports |
@@ -61,3 +62,13 @@ python scripts/make_splits.py       # splits/train.txt, val.txt, test.txt (seed 
 The split, agreed by the team before any model was trained, is patient-level (one baseline scan per subject) and stratified by data source. It uses the 257 TCIA training subjects, the only ones released with expert masks (the 91 validation subjects have no `seg` files).
 
 `python scripts/label_volumes.py --root <path to BraTS-PEDs-v1/Training>` summarises subregion volumes from the masks (`results/label_volume_summary.md`).
+
+## Interface
+
+[Live demo on Hugging Face Spaces](https://huggingface.co/spaces/ANSAR181818/exsu500-phgg-segmentation)
+
+The interface runs the team's trained nnU-Net on four co-registered MRI sequences and displays the tumour segmentation, subregion volumes, and a voxel-wise tumour-probability map.
+
+**Course prototype for research and educational purposes only. Not a medical device. Not for clinical use.**
+
+Source code and deployment requirements are in [`interface/`](interface/). Model weights and MRI data are supplied separately for deployment and are not included in this repository.
