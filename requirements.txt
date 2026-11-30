@@ -1,9 +1,14 @@
-# Draft dependency list. Pin exact versions (pip freeze in the Colab/Kaggle
-# environment we actually use) before the final submission.
-numpy
-pandas
-matplotlib
-scikit-learn
-nibabel
-torch
-monai
+# Core packages used in this project, pinned to the versions of the Google Colab
+# environment in which the models were trained and evaluated (Python 3.13, CUDA 13).
+# The complete pip freeze of that environment is in environment/requirements_colab_freeze.txt.
+# The deployed interface has its own requirements in interface/requirements.txt.
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.16.3
+matplotlib==3.10.0
+scikit-learn==1.6.1
+scikit-image==0.25.2
+nibabel==5.4.2
+SimpleITK==2.5.8
+torch==2.14.1
+nnunetv2==2.8.1
