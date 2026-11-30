@@ -2,7 +2,7 @@
 Automated 3D Segmentation of Paediatric High-Grade Gliomas from Multiparametric Magnetic Resonance Imaging (MRI), with Potential Applications in Treatment Planning.
 
 
-**Team Members:** Itzel Priscilla Aguilar-Valdez, Steven Gill, Iles Ousmer, Ansar Tlemussov
+**Team Members (Group 19):** Itzel Priscilla Aguilar-Valdez, Steven Gill, Iles Ousmer, Ansar Tlemussov
 
 
 **Problem:**
