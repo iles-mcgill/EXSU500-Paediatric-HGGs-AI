@@ -7,3 +7,5 @@ numpy
 matplotlib
 gradio==6.32.0
 spaces
+trimesh
+scikit-image

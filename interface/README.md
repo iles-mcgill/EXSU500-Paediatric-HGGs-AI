@@ -25,7 +25,10 @@ T2-FLAIR) and returns:
 - the segmentation with BraTS-PEDs labels (1 enhancing tumour, 2 non-enhancing tumour, 3 cystic component, 4 peritumoural oedema);
 - predicted volumes of each region;
 - a voxel-wise tumour-probability map (1 − softmax probability of background) and an uncertainty summary;
-- the predicted mask as a NIfTI file.
+- an interactive slice viewer (plane, sequence, overlay, opacity) and, for the bundled example cases,
+  an error map against the expert annotation (correct / false positive / missed);
+- an interactive 3-D model of the predicted subregions;
+- the predicted mask (NIfTI) and the 3-D model (.glb) for download.
 
 Inputs must be preprocessed like BraTS-PEDs (same 3-D grid for all four sequences, 1 mm isotropic).
 Runs on Hugging Face ZeroGPU (GPU attached per request, test-time mirroring on, as in the reported
@@ -43,6 +46,6 @@ model/nnUNetTrainer_100epochs__nnUNetPlans__3d_fullres/
     dataset.json
     plans.json
     fold_0/checkpoint_final.pth
-examples/BraTS-PED-xxxxx-000/        (one internal test case, optional)
+examples/BraTS-PED-xxxxx-000/        (internal test cases, optional; one folder per case)
     BraTS-PED-xxxxx-000-t1n.nii.gz, -t1c, -t2w, -t2f, -seg
 ```

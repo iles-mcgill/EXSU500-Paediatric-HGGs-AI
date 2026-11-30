@@ -67,7 +67,7 @@ The split, agreed by the team before any model was trained, is patient-level (on
 
 [Live demo on Hugging Face Spaces](https://huggingface.co/spaces/ANSAR181818/exsu500-phgg-segmentation)
 
-The interface runs the team's trained nnU-Net on four co-registered MRI sequences and displays the tumour segmentation, subregion volumes, and a voxel-wise tumour-probability map.
+The interface runs the team's trained nnU-Net on four co-registered MRI sequences and displays the tumour segmentation, subregion volumes, and a voxel-wise tumour-probability map. Version 2 adds an interactive slice viewer, error maps against the expert reference for example cases, and a 3D tumour model with GLB download.
 
 **Course prototype for research and educational purposes only. Not a medical device. Not for clinical use.**
 
