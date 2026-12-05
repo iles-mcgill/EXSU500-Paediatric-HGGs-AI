@@ -1,0 +1,8 @@
+region,comparison,mean_diff,ci_low,ci_high,wilcoxon_p
+WT,Random forest vs Threshold,0.203,0.075,0.336,0.011
+WT,nnU-Net vs Random forest,0.404,0.318,0.503,1.1e-07
+TC,nnU-Net vs Random forest,0.408,0.32,0.51,2.6e-07
+ET,nnU-Net vs Random forest,0.353,0.255,0.458,6.3e-06
+NET,nnU-Net vs Random forest,0.356,0.267,0.449,4.5e-07
+CC,nnU-Net vs Random forest,0.323,0.154,0.469,0.0014
+ED,nnU-Net vs Random forest,0.543,0.36,0.715,2.5e-05
